@@ -2,14 +2,5 @@
   "schema_version": 1,
   "name": "Samco Roblox Cloud",
   "author": "samco0015",
-  "macros": [
-    {
-      "id": "rainbow_macro",
-      "name": "Rainbow Event Macro",
-      "version": "1.0.0",
-      "description": "Automatické farmenie Rainbow Eventu",
-      "path": "macros/rainbow_macro_dd1d7f950be192694a141ee29c082f10b9c6043f0963ba2097b99373608e987a.py",
-      "sha256": "dd1d7f950be192694a141ee29c082f10b9c6043f0963ba2097b99373608e987a"
-    }
-  ]
+  "macros": []
 }
